@@ -1,5 +1,5 @@
 Pagina de inici del PacMan amb el titol un link cap a jugar, ajuda, credits e informacio
-![alt=1](/captures/1.png)
+![alt=text](/captures/1.png)
 
 Pagina per a jugar del Pacman amb el escenari els punts i les vides 
 ![](/captures/2.png)
